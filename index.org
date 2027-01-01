@@ -1,0 +1,87 @@
+#+title: CAS CS 320
+#+subtitle: Concepts of Programming Languages
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="style.css" />
+#+OPTIONS: html-style:nil H:2 toc:nil num:nil
+CS 320 is a course /about/ programming languages: their *design* and
+*implementation*.  We take up the programming language as an object of
+formal study.
+* Links
++ Course Manual
++ Course Repository
++ [[https://piazza.com/class/myap4o97gur7gw][Piazza]]
++ [[https://www.gradescope.com/courses/1470557][Gradescope]]
+* Schedule
+|-------+------------------------------------------------+---------------------------------------------------|
+|  Date | Topic                                          | Notes                                             |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 01-19 | Course Introduction                            |                                                   |
+| 01-21 | Basics OCaml I: Introduction                   | A1 out                                            |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 01-25 | Lab 1: Using OCaml and Dune                    |                                                   |
+| 01-26 | Basics OCaml II: Recursion and Lists           |                                                   |
+| 01-28 | Basics OCaml III: Polymorphism                 | A2 out, A1 due                                    |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 02-01 | Quiz 1 (A1)                                    | Last day to add or change to audit                |
+| 02-02 | Algebraic Data Types I: Sums, Products         |                                                   |
+| 02-04 | Algebraic Data Types II: Common ADTs           | A3 out, A2 due                                    |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 02-08 | Quiz 2 (A2)                                    |                                                   |
+| 02-09 | Higher-order Programming I: Basics             |                                                   |
+| 02-11 | Higher-order Programming II: Map, Filter, Fold | A4 out, A3 due                                    |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 02-15 | *No lab*                                       | Presidents' Day                                   |
+| 02-16 | Quiz 3 (A3)                                    | Substitute monday                                 |
+| 02-18 | Intermediate OCaml: Modules                    | A5 out, A4 due                                    |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 02-22 | Quiz 4 (A4)                                    |                                                   |
+| 02-23 | Basic PL Theory I: Inference Rules             | Last day to drop without a "W"                    |
+| 02-25 | Basic PL Theory II: Derivations                | A6 out, A5 due                                    |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 03-01 | Midterm I Review                               |                                                   |
+| 03-02 | *Midterm I* (A1-A5)                            |                                                   |
+| 03-04 | Basic PL Theory III: Formal Grammar            | A7 out, A6 due                                    |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 03-08 | *No lab*                                       | Spring recess                                     |
+| 03-09 | *No lecture*                                   | Spring recess                                     |
+| 03-11 | *No lecture*                                   | Spring recess                                     |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 03-15 | Quiz 5 (A6)                                    |                                                   |
+| 03-16 | Basic PL Theory IV: Parsing & Ambiguity        |                                                   |
+| 03-18 | Basic PL Theory V: Operational Semantics       | A8 out, A7 due                                    |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 03-22 | Quiz 6 (A7)                                    |                                                   |
+| 03-23 | Lambda Calculus I: Substitution semantics      |                                                   |
+| 03-25 | Lambda Calculus II: Environment semantics      | A9 out, A8 due                                    |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 03-29 | Quiz 7 (A8)                                    |                                                   |
+| 03-30 | Lambda Calculus III: Simple Types              |                                                   |
+| 04-01 | Lambda Calculus IV: Progress and Preservation  | A10 out, A9 due                                   |
+| 04-02 |                                                | Last day to drop with a "W" a designate Pass/Fail |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 04-05 | Quiz 8 (A9)                                    |                                                   |
+| 04-06 | Hindley-Milner I: Basics                       |                                                   |
+| 04-08 | Hindley-Milner II: Unification                 | A11 out, A10 due                                  |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 04-12 | Midterm II Review                              |                                                   |
+| 04-13 | *Midterm II* (A1-A10)                          |                                                   |
+| 04-15 | Hindley-Milner III: Principal Types            | A12 out, A11 due                                  |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 04-19 | *No lab*                                       | Patriots’ Day                                     |
+| 04-20 | Pattern Matching I: Basics                     |                                                   |
+| 04-21 | ???                                            | Substitute Monday                                 |
+| 04-22 | Pattern Matching II: Exhaustiveness checking   | A13 out, A12 due                                  |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 04-26 | Quiz 9 (A11, A12)                              |                                                   |
+| 04-27 | Advanced Topics I: Proof Assistants            |                                                   |
+| 04-29 | Advanced Topics II: Proof Assistants           | A13 due                                           |
+|-------+------------------------------------------------+---------------------------------------------------|
+| 05-06 | *Final Exam* (A1-A13)                          | 3:00PM-5:00PM                                     |
+|-------+------------------------------------------------+---------------------------------------------------|
+* Calendar
+#+begin_export html
+<iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&showPrint=0&showTitle=0&showTabs=0&showCalendars=0&showTz=0&mode=WEEK&src=Y18yYzczYjQzZjY2MTMyZjI1NjUyMGYxODNkNmNjYzVmMjI0ODg2Mjk2MzdmNGJhNTNhNWI0ZTVlY2U2YzRmNGVmQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23e4c441" style="border-width:0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+#+end_export
+* Course Staff
++ Instructor: [[https://nmmull.github.io][Nathan Mull]]
++ Teaching Fellow: [[https://uguryav.uz][Uğur Yavuz]]
++ Teaching Assistant: Bala Muralitharan

@@ -1,0 +1,16 @@
+body {
+    margin: 3em;
+    max-width: 800px;
+}
+
+table {
+    width: min(800px, 100%);
+}
+
+a:link {
+    color: #CC0000;
+}
+
+a:visited {
+    color: #CC0000;
+}
