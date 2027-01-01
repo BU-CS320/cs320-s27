@@ -7,7 +7,7 @@ CS 320 is a course /about/ programming languages: their *design* and
 formal study.
 * Links
 + Course Manual
-+ Course Repository
++ [[https://github.com/BU-CS320/cs320-s27][Course Repository]]
 + [[https://piazza.com/class/myap4o97gur7gw][Piazza]]
 + [[https://www.gradescope.com/courses/1470557][Gradescope]]
 * Schedule
